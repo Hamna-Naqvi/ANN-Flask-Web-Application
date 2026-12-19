@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf3fa;
+    color: #263445;
+    min-height: 100vh;
+    padding: 40px 15px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+h1 {
+    color: #17365d;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.form-card,
+.result-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.form-card h2,
+.result-card h1 {
+    color: #17365d;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #64748b;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.input-group {
+    margin-bottom: 17px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #334155;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.2);
+}
+
+button,
+.back-button {
+    display: inline-block;
+    width: 100%;
+    padding: 13px;
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    margin-top: 10px;
+}
+
+button:hover,
+.back-button:hover {
+    background: #173da8;
+}
+
+.result-card {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.result-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+.result-box p {
+    color: #475569;
+    margin-bottom: 12px;
+}
+
+.result-box h2 {
+    color: #1d4ed8;
+    font-size: 30px;
+}
+
+.footer {
+    margin-top: 25px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    .form-card,
+    .result-card {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}

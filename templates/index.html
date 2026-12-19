@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Raisin Classification System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Raisin Classification System</h1>
+        <p class="subtitle">Artificial Neural Network Prediction</p>
+
+        <div class="form-card">
+            <h2>Enter Raisin Features</h2>
+            <p class="description">
+                Enter the seven features below to predict the raisin variety.
+            </p>
+
+            <form action="/predict" method="POST">
+
+                {% for feature in features %}
+                    <div class="input-group">
+                        <label>{{ feature }}</label>
+                        <input type="number" step="any"
+                               name="{{ feature }}" required>
+                    </div>
+                {% endfor %}
+
+                <button type="submit">Predict Raisin Class</button>
+
+            </form>
+        </div>
+
+        <p class="footer">Powered by Artificial Neural Network (ANN)</p>
+    </div>
+
+</body>
+</html>
